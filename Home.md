@@ -14,6 +14,6 @@ BTRFS está sendo aprendido pelo usuário, sua administração. O `/home` será 
 
 Nada de muito importante será fiado nesse disco rígido. Meus objetivos são:
 
-- Aprender a administrar _bad blocks_;
-- Criar utilitários de linhas comando;
-- Observar como o dispositivo vai degradar-se até não prestar mais.
+- Aprender a administrar _bad blocks_
+- Criar utilitários de linhas comando
+- Observar como o dispositivo vai degradar-se até não prestar mais
