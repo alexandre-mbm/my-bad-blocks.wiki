@@ -1,11 +1,12 @@
+**Requisitos**
+
 ```bash
 $ sudo apt-get install python-pandas
 $ sudo apt-get install python-matplotlib
 ```
+**Código exemplo**
 
-**python teste.py**<br/>
-http://stackoverflow.com/a/24555311/3391915<br/> 
-Mas ele plotar uma imagem, seria melhor para gráficos
+[Plotando como imagem](http://stackoverflow.com/a/24555311/3391915). Indicado para geração de gráficos.
 
 Exemplos matemáticos interessantes:
 
