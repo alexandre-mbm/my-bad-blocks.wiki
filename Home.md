@@ -12,4 +12,8 @@ EXT4 permitirá mais manutenção no `/`.
 
 BTRFS está sendo aprendido pelo usuário, sua administração. O `/home` será espelhado num disco sem defeitos.
 
-Nada de muito importante será fiado nesse disco rígido. Os objetivos são aprender a administrar _bad blocks_, criar utilitários de linhas comando, e observar como o dispositivo vai degradar-se até não prestar mais.
+Nada de muito importante será fiado nesse disco rígido. Meus objetivos são:
+
+- Aprender a administrar _bad blocks_;
+- Criar utilitários de linhas comando;
+- Observar como o dispositivo vai degradar-se até não prestar mais.
