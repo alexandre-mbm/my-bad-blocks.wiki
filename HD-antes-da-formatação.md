@@ -1,4 +1,4 @@
-**sda5**
+# sda5
 
 ```
 Inode	Pathname
@@ -8,7 +8,7 @@ Inode	Pathname
 287739	/alexandre/.googleearth/Cache/unified_cache_leveldb_leveldb2/002315.sst
 ```
 
-**sda2**
+# sda2
 
 ```
 Inode	Pathname
