@@ -1,4 +1,4 @@
-# sda5
+**sda5**
 
 ```
 Inode	Pathname
@@ -8,7 +8,7 @@ Inode	Pathname
 287739	/alexandre/.googleearth/Cache/unified_cache_leveldb_leveldb2/002315.sst
 ```
 
-# sda2
+**sda2**
 
 ```
 Inode	Pathname
@@ -17,14 +17,10 @@ Inode	Pathname
 345485	/usr/src/linux-headers-3.5.0-51/drivers/xen/Kconfig
 415646	/var/cache/apt/archives/libavcodec-dev_4%3a0.8.12-0ubuntu0.12.04.1_i386.deb
 565956	/usr/lib/python2.7/dist-packages/pygame/tests/mouse_test.pyc
-```
 
-```
 alexandre$ sudo apt-file search /usr/lib/libTKMath.so.1.1.0
 liboce-foundation1: /usr/lib/libTKMath.so.1.1.0
-```
 
-```
 alexandre$ sudo apt-file search /usr/share/doc/texlive-latex-base-doc/latex/oberdiek/luatex.pdf
 texlive-latex-base-doc: /usr/share/doc/texlive-latex-base-doc/latex/oberdiek/luatex.pdf
 ```
