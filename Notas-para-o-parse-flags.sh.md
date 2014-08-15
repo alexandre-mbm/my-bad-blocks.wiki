@@ -23,17 +23,23 @@ More legends in the **Appendix A** of a [document about devices Kesender](http:/
 
 Or "[Interpreting S.M.A.R.T. Data](http://www.otwesten.de/drivesitter/help/intro/data.htm)" by DriveSitter:
 
-- **W**, Warranty: Indicates attributes that are considered to be life critical for the HDD and covered by the drive warranty. If a S.M.A.R.T. attribute with the warranty flag set exceeds its corresponding threshold and the drive is still within the guarantee period, the manufacturer will most likely replace the drive.
+- **W**, Warranty<br/>
+Indicates attributes that are considered to be life critical for the HDD and covered by the drive warranty. If a S.M.A.R.T. attribute with the warranty flag set exceeds its corresponding threshold and the drive is still within the guarantee period, the manufacturer will most likely replace the drive.
 
-- **P**, Performance: Indicates attributes that represent a performance measure. Performance attributes are generally not considered to be life critical in the eyes of the manufacturer. In one or another case, you might think different.
+- **P**, Performance<br/>
+Indicates attributes that represent a performance measure. Performance attributes are generally not considered to be life critical in the eyes of the manufacturer. In one or another case, you might think different.
 
-- **R**, error Rate: Indicates attributes that represent an error rate.
+- **R**, error Rate<br/>
+Indicates attributes that represent an error rate.
 
-- **C**, Count of occurrences: Indicates attributes that represent the number of occurrences.
+- **C**, Count of occurrences<br/>
+Indicates attributes that represent the number of occurrences.
 
-- **O**, Online test: If set, indicates that the attribute is only updated by an on-line test. If cleared, the attribute is only updated by an off-line test.
+- **O**, Online test<br/>
+If set, indicates that the attribute is only updated by an on-line test. If cleared, the attribute is only updated by an off-line test.
 
-- **S**, Self preserving: Indicates attributes that can be collected or saved even if the S.M.A.R.T. function of the HDD is disabled.
+- **S**, Self preserving<br/>
+Indicates attributes that can be collected or saved even if the S.M.A.R.T. function of the HDD is disabled.
 
 Idea for GUI: HDD Guardian's "[S.M.A.R.T. attributes](https://code.google.com/p/hddguardian/wiki/smart_attributes)" page. For the GSmartControl or the Ubuntu's utility Disks.
 
