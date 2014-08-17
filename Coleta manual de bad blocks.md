@@ -47,3 +47,5 @@ $ dmesg | grep -i -E '([Ii]\/[Oo] error)' | sed 's/^\[[\.0-9 ]*\] //g' | uniq -c
       2 Buffer I/O error on device sdc, logical block 536870911
       1 Buffer I/O error on device sdc, logical block 0
      12 end_request: I/O error, dev sda, sector 70947104
+
+Talvez tenha sido o acesso a um slot vazio de cartão micro SD.
