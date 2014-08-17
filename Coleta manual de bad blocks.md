@@ -35,3 +35,15 @@ $ dmesg | grep -i -E '([Ii]\/[Oo] error)' | sed 's/^\[[\.0-9 ]*\] //g' | uniq -c
 
       1 end_request: I/O error, dev sda, sector 79988696
       3 end_request: I/O error, dev sda, sector 70947104
+
+## 6 ‒ Dom Ago 17 00:43:20 BRT 2014
+
+     48 end_request: I/O error, dev sda, sector 70947104
+     13 Buffer I/O error on device sdc, logical block 0
+      1 Buffer I/O error on device sdc, logical block 1
+      1 Buffer I/O error on device sdc, logical block 2
+      1 Buffer I/O error on device sdc, logical block 3
+      1 Buffer I/O error on device sdc, logical block 0
+      2 Buffer I/O error on device sdc, logical block 536870911
+      1 Buffer I/O error on device sdc, logical block 0
+     12 end_request: I/O error, dev sda, sector 70947104
