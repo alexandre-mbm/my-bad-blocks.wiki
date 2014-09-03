@@ -49,3 +49,10 @@ $ dmesg | grep -i -E '([Ii]\/[Oo] error)' | sed 's/^\[[\.0-9 ]*\] //g' | uniq -c
      12 end_request: I/O error, dev sda, sector 70947104
 
 Talvez tenha sido o acesso a um slot vazio de cartão micro SD.
+
+## 7 ‒ Qua Set  3 12:14:08 BRT 2014
+
+     16 end_request: I/O error, dev sda, sector 70947104
+      2 end_request: I/O error, dev sda, sector 79642136
+
+    133 end_request: I/O error, dev sda, sector 70947104
