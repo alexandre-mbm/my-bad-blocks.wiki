@@ -54,5 +54,24 @@ Talvez tenha sido o acesso a um slot vazio de cartão micro SD.
 
      16 end_request: I/O error, dev sda, sector 70947104
       2 end_request: I/O error, dev sda, sector 79642136
-
     133 end_request: I/O error, dev sda, sector 70947104
+
+# Maio de 2015
+
+```console
+$ dmesg | grep -i -A 3 -E "I.O error"
+[  497.358207] end_request: I/O error, dev sda, sector 71007275
+[  497.359102] btrfs: bdev /dev/sda2 errs: wr 0, rd 3616, flush 0, corrupt 0, gen 0
+[  497.360018] ata2: EH complete
+[  497.360040] incomplete page read in btrfs with offset 1536 and length 2560
+--
+[  499.590235] end_request: I/O error, dev sda, sector 71007275
+[  499.591315] btrfs: bdev /dev/sda2 errs: wr 0, rd 3617, flush 0, corrupt 0, gen 0
+[  499.592414] ata2: EH complete
+[  499.592419] incomplete page read in btrfs with offset 1536 and length 2560
+--
+[  501.850255] end_request: I/O error, dev sda, sector 71007275
+[  501.851529] btrfs: bdev /dev/sda2 errs: wr 0, rd 3618, flush 0, corrupt 0, gen 0
+[  501.852842] ata2: EH complete
+[  501.852846] incomplete page read in btrfs with offset 1536 and length 2560
+```
